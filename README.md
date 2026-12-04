@@ -180,7 +180,7 @@ _Computer Parts Denmark ApS · Jan – Aug 2023 (Remote)_
 
 ![](https://komarev.com/ghpvc/?username=Leonardo-VERA&color=e91e8c&style=for-the-badge&label=Profile+Views)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Leonardo-VERA&theme=radical&exclude_days=Sat,Sun)](https://github.com/Leonardo-VERA)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Leonardo-VERA&theme=radical&mode=weekly)](https://github.com/Leonardo-VERA)
 
 </div>
 
