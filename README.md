@@ -182,6 +182,8 @@ _Computer Parts Denmark ApS · Jan – Aug 2023 (Remote)_
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Leonardo-VERA&theme=radical&mode=weekly)](https://github.com/Leonardo-VERA)
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=Leonardo-VERA&theme=radical&exclude_days=Sat,Sun)](https://github.com/Leonardo-VERA)
+
 </div>
 
 _"Build tools that matter. Make tech feel human."_
